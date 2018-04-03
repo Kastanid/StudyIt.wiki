@@ -1,1 +1,0 @@
-![](/Users/LauraKallas/Downloads/image1.jpeg)
