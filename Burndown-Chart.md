@@ -7,3 +7,7 @@ https://scontent.fhen1-1.fna.fbcdn.net/v/t35.0-12/s2048x2048/30177272_1933976946
 9.-10. nädala TASK: Vormilt andmete salvestamine andmebaasi ja päringute funktsionaalsus. Testimine [10H]
 
 10.-11. nädala TASK: Vormi andmete salvestamine andmebaasi ja nende kuvamine arvustuste lehele. Muud front-end probleemid ja UX parandamine + testimine. [10H]
+
+TEGEMATA:
+
+SISSELOGIMINE [10H]
