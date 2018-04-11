@@ -3,9 +3,13 @@ Tudengitele mõeldud leht, kus neil on võimalik lugeda arvustusi õppeainete ko
 						
 ## Mida grupp tegi selle iteratsiooni ajal?
 Saime tööle andmebaasi ning andmete kuvamise andmebaasist.
+
 Otsing kuvab ainult otsitava arvustuse.
-Arvustuse lisamine andmebaasi  
+
+Arvustuse lisamine andmebaasi 
+ 
 Kõik lehed sisaldavad korrektset infot.
+
 Põhifunktsioonide testimine
 						
 ## Millised olid iga tiimiliikme panused?
