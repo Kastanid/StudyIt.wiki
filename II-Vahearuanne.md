@@ -39,7 +39,9 @@ Bugide fiximine ja päringute korrektne töötamine
 				
 ## Millised probleemid jäid lahendada 3. iteratsiooniks? (Nii toote osas kui eriti grupitöö efektiivsuse ja toimimise osas) 
 Järjepidev programmeerimine, võiks olla vähem pikki pause, kus teiste ainete tõttu pole võimalik keskenduda projekti edasiarendusele.
+
 Sisselogimise ja registreerimise funktsionaalsus. Ootame õppejõu poolset juhendit sellele.
+
 “nice to have” funktsionaalsused, näiteks muutmine, hindamine jne.
 
 ## Mis veel teha on jäänud? 
