@@ -17,7 +17,7 @@ Testi täitsid kokku 8 inimest, A grupis 4 inimest (3 meessoost, 1 naissoost), B
 
 Grupp A:
 
-2. punkti juures leiti, et ei teatud soovitud aine kohta kõiki andmeid peast ning pidi otsima teisel lehelt korrektsed andmed. Arvustuse lisamisel ei suunatud kohe vastavale leheküljele, mis kuvaks lisatud arvustust või kohta, kus peaks saama otsida oma arvustust.
+Teise punkti juures leiti, et ei teatud soovitud aine kohta kõiki andmeid peast ning pidi otsima teisel lehelt korrektsed andmed. Arvustuse lisamisel ei suunatud kohe vastavale leheküljele, mis kuvaks lisatud arvustust või kohta, kus peaks saama otsida oma arvustust.
 
 Grupp B:
 
