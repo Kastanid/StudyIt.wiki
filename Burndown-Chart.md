@@ -1,5 +1,4 @@
-![](https://drive.google.com/drive/folders/1ZcEeb4ZpgjjUqq8B-jaeYcJwsN_Q274L)
-https://drive.google.com/drive/folders/1ZcEeb4ZpgjjUqq8B-jaeYcJwsN_Q274L
+![]https://drive.google.com/file/d/1vtZS0jZo0jDLumjA_Uw0f-hba4gpcFxl/view?usp=sharing
 
 
 8.-9. nädala TASK: Projekti korrastamine, funktsionaalsuse tagamine, varem ei töödanud nii nagu peab. Andmebaasi sidumine ja front-endi vormi loomine [13H + 7H]
