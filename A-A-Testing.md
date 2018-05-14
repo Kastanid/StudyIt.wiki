@@ -13,7 +13,7 @@ Testimise protsessis jälgisid testitavad järgnevaid etappe:
 ● Leia üles oma arvustus
 
 
-Testi täitsid kokku 20 inimest, A grupis 10 inimest (5 meessoost, 5 naissoost), B grupis 10 inimest (5 meessoost, 5 naissoost).
+Testi täitsid kokku 20 inimest, ühes grupis 10 inimest (5 meessoost, 5 naissoost), teises grupis 10 inimest (5 meessoost, 5 naissoost).
 
 Grupp A:
 
