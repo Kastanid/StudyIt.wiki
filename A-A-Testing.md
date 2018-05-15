@@ -13,7 +13,7 @@
 ● Leia üles oma arvustus
 
 
-Testi täitsid kokku 20 inimest, ühes grupis 10 inimest (5 meessoost, 5 naissoost), teises grupis 10 inimest (5 meessoost, 5 naissoost). `**_Hinnatud on skaalal 0-5, kus 5 on, et oli lihtne ülesanne ja kõik said hakkama ja 0, et keegi ei saanud hakkama _**`
+Testi täitsid kokku 20 inimest, ühes grupis 10 inimest (5 meessoost, 5 naissoost), teises grupis 10 inimest (5 meessoost, 5 naissoost). Hinnatud on skaalal 0-5, kus 5 on, et oli lihtne ülesanne ja kõik said hakkama ja 0, et keegi ei saanud hakkama 
 
 ### Grupp 1:
 ● 5/5 Leida vastav leht, mis võimaldab lisada uue arvustuse
@@ -39,11 +39,11 @@ Teise punkti juures leiti, et ei teatud soovitud aine kohta kõiki andmeid peast
 
 ● 3/5 Leia koht, mis võimaldab otsida sinu lisatud arvustust
 
-● Otsi oma arvustust
+● 5/5 Otsi oma arvustust
 
-● Leia üles oma arvustus
+● 5/5 Leia üles oma arvustus
 
 Samuti tõi grupp B välja, et arvustuse lisamisel ei teatud õppeaine koodi peast ning pidid selle välja otsima ÕISist.
 
 ## Järeldused
-Võib öelda, et kõige keerulisem ülesanne oli uue arvustuse lisamine, mis valmistas raskust just sellepärast et ei löö ette õppeaine täpset nimetust ja ainekoodi. Tahtsime oma projekti alguses ühendada Õisiga, et tulebki automaatselt dropdown list ja kasutaja saab hõlpsasti valida õppeaine nimetuse, koodi ja õppejõu nime, kuid koostöö soov jäi ainult meie poolseks.
+Võib öelda, et kõige keerulisem ülesanne oli uue arvustuse lisamine, mis valmistas raskust just sellepärast et ei löö ette õppeaine täpset nimetust ja ainekoodi. Tahtsime oma projekti alguses ühendada ÕISiga, kuid koostöö soov jäi ainult meie poolseks.
