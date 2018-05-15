@@ -1,5 +1,6 @@
 ## 2 iteratsiooni Burndown Chart
 https://drive.google.com/file/d/1lo-FrneheKzWwwMHxHXA9M9sprXRytZ8/view?usp=sharing
+(vertikaalteljel on tunnid ja horisontaalteljel on õppenädalad)
 
 
 8.-9. nädala TASK: Projekti korrastamine, funktsionaalsuse tagamine, varem ei töödanud nii nagu peab. Andmebaasi sidumine ja front-endi vormi loomine [13H + 7H]
@@ -14,3 +15,4 @@ SISSELOGIMINE [10H]
 
 ## 2 ja 3nda iteratsiooni Burndown Chart
 https://drive.google.com/file/d/1J-JGHp0nlTnFXs3EoMnyClkdpfRXxitb/view?usp=sharing
+(vertikaalteljel on tunnid ja horisontaalteljel on õppenädalad)
