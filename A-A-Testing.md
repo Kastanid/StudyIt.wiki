@@ -13,7 +13,7 @@
 ● Leia üles oma arvustus
 
 
-Testi täitsid kokku 20 inimest, ühes grupis 10 inimest (5 meessoost, 5 naissoost), teises grupis 10 inimest (5 meessoost, 5 naissoost). _Hinnatud on skaalal 0-5, kus 5 on, et oli lihtne ülesanne ja kõik said hakkama ja 0, et keegi ei saanud hakkama _
+Testi täitsid kokku 20 inimest, ühes grupis 10 inimest (5 meessoost, 5 naissoost), teises grupis 10 inimest (5 meessoost, 5 naissoost). `**_Hinnatud on skaalal 0-5, kus 5 on, et oli lihtne ülesanne ja kõik said hakkama ja 0, et keegi ei saanud hakkama _**`
 
 ### Grupp 1:
 ● 5/5 Leida vastav leht, mis võimaldab lisada uue arvustuse
