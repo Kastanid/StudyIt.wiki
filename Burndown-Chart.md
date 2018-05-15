@@ -1,5 +1,7 @@
 ## 2 iteratsiooni Burndown Chart
+![](https://scontent.fhen1-1.fna.fbcdn.net/v/t1.15752-9/32703970_1970799636286322_7503440580601446400_n.png?_nc_cat=0&oh=6592b5183391f34d78eab84bdd0c7d79&oe=5B8D3545)
 https://drive.google.com/file/d/1lo-FrneheKzWwwMHxHXA9M9sprXRytZ8/view?usp=sharing
+
 (vertikaalteljel on tunnid ja horisontaalteljel on õppenädalad)
 
 
@@ -14,5 +16,7 @@ TEGEMATA:
 SISSELOGIMINE [10H]
 
 ## 2 ja 3nda iteratsiooni Burndown Chart
+![](https://scontent.fhen1-1.fna.fbcdn.net/v/t1.15752-9/32541334_1970800262952926_5662788507169456128_n.png?_nc_cat=0&oh=d697ac867753524bbd344b0cb94306b7&oe=5B7FC7BB)
 https://drive.google.com/file/d/1J-JGHp0nlTnFXs3EoMnyClkdpfRXxitb/view?usp=sharing
+
 (vertikaalteljel on tunnid ja horisontaalteljel on õppenädalad)
