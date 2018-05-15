@@ -1,4 +1,4 @@
-https://drive.google.com/file/d/1vtZS0jZo0jDLumjA_Uw0f-hba4gpcFxl/view?usp=sharing
+https://drive.google.com/file/d/1lo-FrneheKzWwwMHxHXA9M9sprXRytZ8/view?usp=sharing
 
 
 8.-9. nädala TASK: Projekti korrastamine, funktsionaalsuse tagamine, varem ei töödanud nii nagu peab. Andmebaasi sidumine ja front-endi vormi loomine [13H + 7H]
@@ -10,3 +10,6 @@ https://drive.google.com/file/d/1vtZS0jZo0jDLumjA_Uw0f-hba4gpcFxl/view?usp=shari
 TEGEMATA:
 
 SISSELOGIMINE [10H]
+
+## 2 ja 3nda iteratsiooni Burndown Chart
+https://drive.google.com/file/d/1J-JGHp0nlTnFXs3EoMnyClkdpfRXxitb/view?usp=sharing
