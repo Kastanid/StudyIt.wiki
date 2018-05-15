@@ -31,16 +31,19 @@ Testi täitsid kokku 20 inimest, ühes grupis 10 inimest (5 meessoost, 5 naissoo
 Teise punkti juures leiti, et ei teatud soovitud aine kohta kõiki andmeid peast ning pidi otsima teisel lehelt korrektsed andmed. Arvustuse lisamisel ei suunatud kohe vastavale leheküljele, mis kuvaks lisatud arvustust või kohta, kus peaks saama otsida oma arvustust.
 
 ### Grupp 2:
-● Leida vastav leht, mis võimaldab lisada uue arvustuse
+● 5/5 Leida vastav leht, mis võimaldab lisada uue arvustuse
 
-● Lisa uus arvustus täites ära kõik väljad
+● 2/5 Lisa uus arvustus täites ära kõik väljad
 
-● Salvesta arvustus
+● 5/5 Salvesta arvustus
 
-● Leia koht, mis võimaldab otsida sinu lisatud arvustust
+● 3/5 Leia koht, mis võimaldab otsida sinu lisatud arvustust
 
 ● Otsi oma arvustust
 
 ● Leia üles oma arvustus
 
 Samuti tõi grupp B välja, et arvustuse lisamisel ei teatud õppeaine koodi peast ning pidid selle välja otsima ÕISist.
+
+## Järeldused
+Võib öelda, et kõige keerulisem ülesanne oli uue arvustuse lisamine, mis valmistas raskust just sellepärast et ei löö ette õppeaine täpset nimetust ja ainekoodi. Tahtsime oma projekti alguses ühendada Õisiga, et tulebki automaatselt dropdown list ja kasutaja saab hõlpsasti valida õppeaine nimetuse, koodi ja õppejõu nime, kuid koostöö soov jäi ainult meie poolseks.
